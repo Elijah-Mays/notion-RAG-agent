@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+
+# FAISS index files
+vectorstore/
+
+# macOS files
+.DS_Store
